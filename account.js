@@ -6,12 +6,12 @@ var website_name = "ALC TOP UP ZONE";
 // =======================================================
 // TELEGRAM CHANNEL LINK
 // =======================================================
-var telegram_channel_link = "https://t.me/alc_topup_zone";
+var telegram_channel_link = "t.me/alcraj_official";
 
 // =======================================================
 // TELEGRAM GROUP LINK
 // =======================================================
-var telegram_group_link = "https://t.me/alc_topup_zone_group";
+var telegram_group_link = "https://t.me/alc_topup_zone";
 
 // =======================================================
 // YOUTUBE CHANNEL LINK
